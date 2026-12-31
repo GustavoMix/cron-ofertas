@@ -1,6 +1,6 @@
 # Fuentes del cron de ofertas (Bolivia)
 
-261 fuentes: 19 webs y 242 páginas de Facebook.
+274 fuentes: 27 webs, 245 páginas de Facebook y 2 cuentas de TikTok.
 Las encontró el buscador el 31/12/2026. No todas están activas ni publican ofertas cada día.
 El cron usa su propia copia de esta lista: cambiar este archivo no cambia el cron.
 
@@ -25,6 +25,19 @@ El cron usa su propia copia de esta lista: cambiar este archivo no cambia el cro
 - https://www.bcp.com.bo
 - https://www.lostiempos.com
 - https://eju.tv
+- https://www.entel.bo
+- https://www.tigo.com.bo
+- https://www.bmsc.com.bo
+- https://www.baneco.com.bo
+- https://www.hipermaxi.com
+- https://www.eldiario.net
+- https://www.reduno.com.bo
+- https://www.opinion.com.bo
+
+## TikTok
+
+- https://www.tiktok.com/@pielboliviana
+- https://www.tiktok.com/@fsa.bo
 
 ## Facebook: cupones y agregadores
 
@@ -192,6 +205,9 @@ El cron usa su propia copia de esta lista: cambiar este archivo no cambia el cro
 
 - https://www.facebook.com/SupermercadosFidalga/
 - https://www.facebook.com/HipermaxiLPZCBB/
+- https://www.facebook.com/HipermaxiSC/
+- https://www.facebook.com/p/Hipermaxi-Cambodromo-100083846935434/
+- https://www.facebook.com/farmaciashipermaxi/
 - https://www.facebook.com/AmarketBolivia/
 - https://www.facebook.com/ShoppingFidalga/
 - https://www.facebook.com/ShoppingICNorte/

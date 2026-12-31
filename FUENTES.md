@@ -1,6 +1,6 @@
 # Fuentes del cron de ofertas (Bolivia)
 
-274 fuentes: 27 webs, 245 páginas de Facebook y 2 cuentas de TikTok.
+279 fuentes: 30 webs, 245 páginas de Facebook y 4 cuentas de TikTok.
 Las encontró el buscador el 31/12/2026. No todas están activas ni publican ofertas cada día.
 El cron usa su propia copia de esta lista: cambiar este archivo no cambia el cron.
 
@@ -33,11 +33,16 @@ El cron usa su propia copia de esta lista: cambiar este archivo no cambia el cro
 - https://www.eldiario.net
 - https://www.reduno.com.bo
 - https://www.opinion.com.bo
+- https://www.yape.com.bo
+- https://www.bg.com.bo
+- https://eldeber.com.bo
 
 ## TikTok
 
 - https://www.tiktok.com/@pielboliviana
 - https://www.tiktok.com/@fsa.bo
+- https://www.tiktok.com/@multicine.bo
+- https://www.tiktok.com/@cinecenterbo
 
 ## Facebook: cupones y agregadores
 

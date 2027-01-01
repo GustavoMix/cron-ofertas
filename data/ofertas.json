@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T02:14:07-04:00",
+ "generated_at": "2027-01-01T08:11:10-04:00",
  "best_id": "fcbcb-libros-2027-01-15",
- "sources_checked": 0,
- "sources_total": 0,
+ "sources_checked": 66,
+ "sources_total": 67,
  "parts": {
   "cines_eventos_tiendas": {
    "generated_at": "2027-01-01T02:09:48-04:00",
@@ -18,10 +18,10 @@
    "sources_total": null
   },
   "comida": {
-   "generated_at": "2027-01-01T02:14:07-04:00",
-   "best_id": "wistupiku-yape-2027-01-01",
-   "sources_checked": null,
-   "sources_total": null
+   "generated_at": "2027-01-01T08:11:10-04:00",
+   "best_id": null,
+   "sources_checked": 66,
+   "sources_total": 67
   }
  },
  "offers": [
@@ -393,54 +393,26 @@
    "part": "cines_eventos_tiendas"
   },
   {
-   "id": "baneco-pedidosya-viernes",
-   "business": "PedidosYa",
-   "title": "20% los viernes",
+   "id": "pc-burger-king-pies",
+   "business": "Burger King",
+   "title": "2 pies de manzana por Bs 20",
    "category": "comida",
-   "url": "https://www.baneco.com.bo/tarjeta-de-credito",
-   "kind": "descuento",
-   "status": "vigente",
-   "highlight": "20%",
-   "weekdays": [
-    5
-   ],
-   "excluded_dates": [
-    "2027-01-01"
-   ],
-   "payment": "Tarjeta de crédito del Banco Económico",
-   "conditions": "Hasta Bs 50 por pedido y Bs 100 al mes. No vale en feriados.",
-   "part": "comida"
-  },
-  {
-   "id": "bmsc-yango-domingos",
-   "business": "Yango",
-   "title": "20% en restaurantes los domingos",
-   "category": "comida",
-   "url": "https://www.bmsc.com.bo/clientBenefitDetails?key=detalle-beneficio-siete",
-   "kind": "descuento",
-   "status": "vigente",
-   "highlight": "20%",
-   "weekdays": [
-    7
-   ],
-   "departments": [
-    "La Paz",
-    "Santa Cruz",
-    "Cochabamba"
-   ],
-   "payment": "Tarjetas del Banco Mercantil Santa Cruz",
-   "conditions": "Hasta Bs 50 por pedido.",
+   "url": "https://www.burgerking.com.bo/novedades/coleccion-del-rey/",
+   "kind": "util",
+   "status": "por_confirmar",
+   "highlight": "Bs 20",
+   "price_now": 20,
+   "conditions": "No se ve la fecha ni si es una rebaja.",
    "part": "comida"
   },
   {
    "id": "pc-jades",
-   "business": "Jades Pizzas",
-   "title": "10% los martes",
+   "business": "Jade's Pizzas",
+   "title": "10% en todas las pizzas los martes",
    "category": "comida",
    "url": "https://www.facebook.com/jadespizzas.tarija/",
    "kind": "descuento",
    "status": "por_confirmar",
-   "conditions": "La publicación no tiene fecha.",
    "highlight": "10%",
    "weekdays": [
     2
@@ -448,78 +420,81 @@
    "departments": [
     "Tarija"
    ],
+   "conditions": "La publicación no tiene fecha.",
    "part": "comida"
   },
   {
-   "id": "pc-pikorico",
-   "business": "Piko Rico",
-   "title": "2 hamburguesas y papas",
+   "id": "pc-pizza-steve-viernes",
+   "business": "Pizza Steve",
+   "title": "Los viernes, la segunda pizza a Bs 5",
    "category": "comida",
-   "url": "https://www.facebook.com/Pikoricoempanadas/",
+   "url": "https://www.facebook.com/pizzastevebolivia/",
    "kind": "descuento",
    "status": "por_confirmar",
-   "conditions": "Es de diciembre, pero no dice el año.",
+   "highlight": "2ª Bs 5",
+   "weekdays": [
+    5
+   ],
+   "detail": "La Paz y otras ciudades.",
+   "conditions": "La publicación no tiene fecha. Puede cambiar según la sucursal.",
+   "part": "comida"
+  },
+  {
+   "id": "pc-planet-chicken",
+   "business": "Planet Chicken",
+   "title": "2x1 los martes y jueves",
+   "category": "comida",
+   "url": "https://www.facebook.com/planetchickenofficial/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "highlight": "2x1",
+   "weekdays": [
+    2,
+    4
+   ],
+   "departments": [
+    "Cochabamba",
+    "La Paz"
+   ],
+   "conditions": "La publicación no tiene fecha.",
+   "part": "comida"
+  },
+  {
+   "id": "pc-sushi-to-go-jueves",
+   "business": "Sushi To Go",
+   "title": "Handroll de kanikama y uno de pollo los jueves",
+   "category": "comida",
+   "url": "https://www.facebook.com/people/Sushi-To-Go/61556325977358/",
+   "kind": "descuento",
+   "status": "por_confirmar",
    "highlight": "Bs 49",
    "price_now": 49,
-   "departments": [
-    "Santa Cruz"
-   ],
-   "part": "comida"
-  },
-  {
-   "id": "pc-pizza-steve",
-   "business": "Pizza Steve Achumani",
-   "title": "2x1 los jueves",
-   "category": "comida",
-   "url": "https://www.facebook.com/PizzaSteveAchumani/",
-   "kind": "descuento",
-   "status": "por_confirmar",
-   "conditions": "La publicación no tiene fecha.",
-   "highlight": "2x1",
    "weekdays": [
     4
    ],
    "departments": [
-    "La Paz"
+    "Santa Cruz"
    ],
+   "conditions": "La publicación no tiene fecha.",
    "part": "comida"
   },
   {
-   "id": "pc-pollos-yacks",
-   "business": "Pollos Yack's",
-   "title": "Combos navideños rebajados",
+   "id": "pc-sushi-to-go-martes",
+   "business": "Sushi To Go",
+   "title": "2 handrolls de pollo los martes",
    "category": "comida",
-   "url": "https://www.facebook.com/pollosyacks/",
+   "url": "https://www.facebook.com/people/Sushi-To-Go/61556325977358/",
    "kind": "descuento",
    "status": "por_confirmar",
-   "conditions": "No se ven precios.",
-   "departments": [
-    "La Paz"
-   ],
-   "part": "comida"
-  },
-  {
-   "id": "wistupiku-yape-2027-01-01",
-   "business": "Wistupiku",
-   "title": "Empanada de pollo y mocochinchi",
-   "category": "comida",
-   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
-   "kind": "descuento",
-   "status": "vigente",
-   "highlight": "Bs 14",
-   "price_now": 14,
-   "price_before": 20,
-   "dates": [
-    "2027-01-01"
+   "highlight": "Bs 39",
+   "price_now": 39,
+   "weekdays": [
+    2
    ],
    "departments": [
-    "Santa Cruz",
-    "Cochabamba",
-    "La Paz",
-    "Chuquisaca"
+    "Santa Cruz"
    ],
-   "payment": "QR de Yape",
-   "conditions": "En sucursales participantes y según stock.",
+   "conditions": "La publicación no tiene fecha.",
    "part": "comida"
   }
  ]

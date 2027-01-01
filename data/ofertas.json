@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T02:09:48-04:00",
+ "generated_at": "2027-01-01T02:09:49-04:00",
  "best_id": "fcbcb-libros-2027-01-15",
  "sources_checked": 0,
  "sources_total": 0,
@@ -10,9 +10,202 @@
    "best_id": "fcbcb-libros-2027-01-15",
    "sources_checked": null,
    "sources_total": null
+  },
+  "bancos_super_viajes": {
+   "generated_at": "2027-01-01T02:09:49-04:00",
+   "best_id": "farmacorp-yape-2027-01-03",
+   "sources_checked": null,
+   "sources_total": null
   }
  },
  "offers": [
+  {
+   "id": "amarket-yape-2027-01-03",
+   "business": "Amarket",
+   "title": "10% en tu compra",
+   "category": "super_farmacia",
+   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "10%",
+   "dates": [
+    "2027-01-03"
+   ],
+   "departments": [
+    "Santa Cruz"
+   ],
+   "payment": "QR de Yape",
+   "conditions": "En sucursales participantes y según stock.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "bg-comercios",
+   "business": "Banco Ganadero",
+   "title": "Descuentos en más de 20 comercios",
+   "category": "bancos_telefonia",
+   "url": "https://www.bg.com.bo/beneficios/programa-descuentos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "payment": "Tarjetas del banco",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "bmsc-comercios",
+   "business": "Banco Mercantil Santa Cruz",
+   "title": "Entre 5% y 20% en comercios",
+   "category": "bancos_telefonia",
+   "url": "https://www.bmsc.com.bo/benefits/discounts",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "5–20%",
+   "payment": "Tarjetas del banco",
+   "conditions": "Depende del comercio y del día.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "entel-hogar-l-2027-01-31",
+   "business": "Entel Hogar",
+   "title": "Plan L rebajado por 3 meses",
+   "category": "bancos_telefonia",
+   "url": "https://www.entel.bo/CombosPromocionesVigentes",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "Bs 210",
+   "price_now": 210,
+   "price_before": 420,
+   "ends_on": "2027-01-31",
+   "conditions": "Para instalaciones hasta el 31 de enero. Exige quedarse 6 meses.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "entel-hogar-m-2027-01-31",
+   "business": "Entel Hogar",
+   "title": "Plan M rebajado por 3 meses",
+   "category": "bancos_telefonia",
+   "url": "https://www.entel.bo/CombosPromocionesVigentes",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "Bs 160",
+   "price_now": 160,
+   "price_before": 320,
+   "ends_on": "2027-01-31",
+   "conditions": "Para instalaciones hasta el 31 de enero. Exige quedarse 6 meses.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "entel-hogar-s-2027-01-31",
+   "business": "Entel Hogar",
+   "title": "Plan S rebajado por 3 meses",
+   "category": "bancos_telefonia",
+   "url": "https://www.entel.bo/CombosPromocionesVigentes",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "Bs 239",
+   "price_now": 239,
+   "price_before": 250,
+   "ends_on": "2027-01-31",
+   "conditions": "Para instalaciones hasta el 31 de enero. Exige quedarse 6 meses.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "entel-hogar-xl-2027-01-31",
+   "business": "Entel Hogar",
+   "title": "Plan XL rebajado por 3 meses",
+   "category": "bancos_telefonia",
+   "url": "https://www.entel.bo/CombosPromocionesVigentes",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "Bs 260",
+   "price_now": 260,
+   "price_before": 520,
+   "ends_on": "2027-01-31",
+   "conditions": "Para instalaciones hasta el 31 de enero. Exige quedarse 6 meses.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "entel-ilimitado-2027-02-05",
+   "business": "Entel",
+   "title": "Internet ilimitado: 12 horas a Bs 6 o 2 días a Bs 15",
+   "category": "bancos_telefonia",
+   "url": "https://www.entel.bo/MovilPromosVigentes",
+   "kind": "util",
+   "status": "vigente",
+   "highlight": "Bs 6",
+   "ends_on": "2027-02-05",
+   "detail": "No es un descuento, pero puede servirte.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "farmacorp-yape-2027-01-03",
+   "business": "Farmacorp",
+   "title": "15% en 220 sucursales",
+   "category": "super_farmacia",
+   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "15%",
+   "dates": [
+    "2027-01-03"
+   ],
+   "payment": "QR de Yape",
+   "conditions": "No incluye psicotrópicos ni estupefacientes.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "pasajes-ninos-mayores",
+   "business": "Buses y aerolíneas",
+   "title": "50% en buses interdepartamentales para niños de 4 a 12 años",
+   "category": "servicios",
+   "url": "https://www.eldiario.net/portal/2026/12/23/att-recuerda-descuentos-de-hasta-50-en-pasajes-durante-fin-de-ano/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "50%",
+   "detail": "Adultos mayores: 20% en bus y 40% en avión. Es obligatorio por norma.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "pc-hipermaxi-jueves",
+   "business": "Farmacias Hipermaxi",
+   "title": "10% los jueves",
+   "category": "super_farmacia",
+   "url": "https://deredes.tv/2025/12/29/este-jueves-cuida-tu-salud-y-tu-bolsillo-jueves-de-ahorro-en-farmacias-hipermaxi-10-de-descuento-en-el-total-de-tu/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "La nota que lo respalda es de 2025.",
+   "highlight": "10%",
+   "weekdays": [
+    4
+   ],
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "tigo-hogar-navidad-2027-01-10",
+   "business": "Tigo Hogar",
+   "title": "TV Inicial, «Ahorro Navideño»",
+   "category": "bancos_telefonia",
+   "url": "https://ayuda.tigo.com.bo/hc/centro-de-ayuda/es/categories/internet-fijo",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "Bs 100",
+   "price_now": 100,
+   "ends_on": "2027-01-10",
+   "detail": "Incluye el mes en curso y la instalación.",
+   "conditions": "Para clientes nuevos.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "tigo-recargas-2027-02-09",
+   "business": "Tigo",
+   "title": "50% extra en recargas",
+   "category": "bancos_telefonia",
+   "url": "https://ayuda.tigo.com.bo/hc/centro-de-ayuda/es/categories/movil",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "+50%",
+   "ends_on": "2027-02-09",
+   "payment": "Mi Tigo, Tigo Money, apps de bancos o billeteras",
+   "part": "bancos_super_viajes"
+  },
   {
    "id": "aerosmith-bonjovi-cbba-2027-01-21",
    "business": "Krapula y SoleLuna",

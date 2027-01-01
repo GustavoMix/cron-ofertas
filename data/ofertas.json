@@ -1,0 +1,197 @@
+{
+ "schema": 1,
+ "generated_at": "2027-01-01T02:09:48-04:00",
+ "best_id": "fcbcb-libros-2027-01-15",
+ "sources_checked": 0,
+ "sources_total": 0,
+ "parts": {
+  "cines_eventos_tiendas": {
+   "generated_at": "2027-01-01T02:09:48-04:00",
+   "best_id": "fcbcb-libros-2027-01-15",
+   "sources_checked": null,
+   "sources_total": null
+  }
+ },
+ "offers": [
+  {
+   "id": "aerosmith-bonjovi-cbba-2027-01-21",
+   "business": "Krapula y SoleLuna",
+   "title": "Tributo a Aerosmith y Bon Jovi",
+   "category": "eventos",
+   "url": "https://superticket.bo/Tributo-a-Aerosmith-y-Bon-Jovi-por-Krapula-y-SoleLuna--Cochabamba-",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "Cochabamba"
+   ],
+   "detail": "La web de SuperTicket no muestra el precio desde el listado: revisalo en el enlace.",
+   "dates": [
+    "2027-01-21"
+   ],
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "cinemark-baneco-jueves-2027-01",
+   "business": "Cinemark",
+   "title": "50% los jueves en salas 2D, 3D y Premier",
+   "category": "cines",
+   "url": "https://www.cinemark.com.bo/promociones",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "50%",
+   "weekdays": [
+    4
+   ],
+   "ends_on": "2027-01-24",
+   "payment": "Tarjeta de crédito del Banco Económico",
+   "detail": "En boletería o por internet. La página no indica la ciudad.",
+   "conditions": "Confirmá los horarios el 31 de diciembre por ser víspera de Año Nuevo.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "circus-circus-scz-2027",
+   "business": "Circus Circus",
+   "title": "Show de motociclistas freestyle",
+   "category": "eventos",
+   "url": "https://superticket.bo/Circus-Circus-show-Freestyle-Motociclistas--Santa-Cruz-",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "Santa Cruz"
+   ],
+   "detail": "Funciones el 31 de diciembre y en enero, 18:45 y 20:45. Mirá los días en el enlace.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "dismac-yape-2027-01-02",
+   "business": "Dismac",
+   "title": "10% en marcas seleccionadas",
+   "category": "tiendas",
+   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "10%",
+   "dates": [
+    "2027-01-02"
+   ],
+   "departments": [
+    "Santa Cruz",
+    "La Paz",
+    "Cochabamba",
+    "Tarija",
+    "Chuquisaca"
+   ],
+   "payment": "QR de Yape",
+   "conditions": "En sucursales participantes y según stock.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "electro-preste-2027",
+   "business": "SuperTicket",
+   "title": "Electro Preste 2027",
+   "category": "eventos",
+   "url": "https://superticket.bo/Electro-Preste-2027",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "La Paz"
+   ],
+   "place": "El Alto",
+   "detail": "La web de SuperTicket no muestra el precio desde el listado: revisalo en el enlace.",
+   "dates": [
+    "2027-01-22",
+    "2027-01-23"
+   ],
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "fcbcb-libros-2027-01-15",
+   "business": "Fundación Cultural del BCB",
+   "title": "Hasta 50% en más de 500 libros",
+   "category": "tiendas",
+   "url": "https://www.opinion.com.bo/cultura/navidad-libros-bolivia-regalar-conocer-pais/202612240939191000943.html",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "50%",
+   "ends_on": "2027-01-15",
+   "detail": "Sedes por confirmar.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "pc-bubblegummers",
+   "business": "Bubblegummers",
+   "title": "Hasta 30% en calzado infantil",
+   "category": "tiendas",
+   "url": "https://www.facebook.com/p/Bubblegummers-Bolivia-100089157201470/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "La publicación no tiene fecha.",
+   "highlight": "30%",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "pc-cinecenter-miercoles",
+   "business": "Cine Center",
+   "title": "«Mini precios» los miércoles",
+   "category": "cines",
+   "url": "https://www.tiktok.com/@cinecenterbo",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "La publicación no tiene fecha.",
+   "weekdays": [
+    3
+   ],
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "pc-multicine-miercoles",
+   "business": "Multicine",
+   "title": "2x1 los miércoles",
+   "category": "cines",
+   "url": "https://www.tiktok.com/@multicine.bo",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "El buscador mezcla publicaciones de varios años y la web no se pudo abrir.",
+   "highlight": "2x1",
+   "weekdays": [
+    3
+   ],
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "santana-lpz-2027-01-08",
+   "business": "SuperTicket",
+   "title": "Especial Santana",
+   "category": "eventos",
+   "url": "https://superticket.bo/Super-Especial-Santana--La-Paz-",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "La Paz"
+   ],
+   "detail": "La web de SuperTicket no muestra el precio desde el listado: revisalo en el enlace.",
+   "dates": [
+    "2027-01-08"
+   ],
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "tango-lpz-2027-01",
+   "business": "SuperTicket",
+   "title": "Espectáculo del Tango",
+   "category": "eventos",
+   "url": "https://superticket.bo/Espectaculo-del-Tango",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "La Paz"
+   ],
+   "detail": "La web de SuperTicket no muestra el precio desde el listado: revisalo en el enlace.",
+   "dates": [
+    "2027-01-08",
+    "2027-01-09"
+   ],
+   "part": "cines_eventos_tiendas"
+  }
+ ]
+}

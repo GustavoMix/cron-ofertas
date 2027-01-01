@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T08:11:12-04:00",
- "best_id": "farmacorp-yape-2027-01-03",
- "sources_checked": 134,
- "sources_total": 135,
+ "generated_at": "2027-01-01T08:11:14-04:00",
+ "best_id": "entel-hogar-m-2027-01-31",
+ "sources_checked": 202,
+ "sources_total": 203,
  "parts": {
   "cines_eventos_tiendas": {
    "generated_at": "2027-01-01T08:11:12-04:00",
@@ -12,10 +12,10 @@
    "sources_total": 68
   },
   "bancos_super_viajes": {
-   "generated_at": "2027-01-01T02:09:49-04:00",
-   "best_id": "farmacorp-yape-2027-01-03",
-   "sources_checked": null,
-   "sources_total": null
+   "generated_at": "2027-01-01T08:11:14-04:00",
+   "best_id": "entel-hogar-m-2027-01-31",
+   "sources_checked": 68,
+   "sources_total": 68
   },
   "comida": {
    "generated_at": "2027-01-01T08:11:10-04:00",
@@ -37,35 +37,163 @@
    "dates": [
     "2027-01-03"
    ],
+   "payment": "QR de Yape",
    "departments": [
     "Santa Cruz"
    ],
-   "payment": "QR de Yape",
-   "conditions": "En sucursales participantes y según stock.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "baneco-pedidosya-viernes",
+   "business": "PedidosYa",
+   "title": "20% los viernes",
+   "category": "comida",
+   "url": "https://www.baneco.com.bo/beneficios-tarjeta-credito",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "20%",
+   "weekdays": [
+    5
+   ],
+   "excluded_dates": [
+    "2027-01-01"
+   ],
+   "payment": "Tarjeta de crédito del Banco Económico",
+   "conditions": "No vale en feriados. Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "baneco-prime-cinemas-jueves",
+   "business": "Prime Cinemas",
+   "title": "50% los jueves en salas 2D",
+   "category": "cines",
+   "url": "https://www.baneco.com.bo/tarjeta-de-credito-detalles/96",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "50%",
+   "weekdays": [
+    4
+   ],
+   "departments": [
+    "Cochabamba"
+   ],
+   "payment": "Tarjeta de crédito del Banco Económico",
+   "conditions": "Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "bcp-fergus",
+   "business": "Fergus",
+   "title": "30% con tarjeta BCP",
+   "category": "otros",
+   "url": "https://www.bcp.com.bo/Personas/TusBeneficiosBCP",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "30%",
+   "payment": "Tarjeta BCP",
+   "conditions": "Hasta Bs 1.500 de descuento. No se ve la ciudad. Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "bcp-supermercado-red",
+   "business": "Supermercado RED",
+   "title": "5% con tarjeta BCP",
+   "category": "super_farmacia",
+   "url": "https://www.bcp.com.bo/Personas/TusBeneficiosBCP",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "5%",
+   "payment": "Tarjeta BCP",
+   "conditions": "Hasta Bs 1.000. No se ve la ciudad. Sin fecha de fin publicada.",
    "part": "bancos_super_viajes"
   },
   {
    "id": "bg-comercios",
    "business": "Banco Ganadero",
-   "title": "Descuentos en más de 20 comercios",
+   "title": "Descuentos en comercios",
    "category": "bancos_telefonia",
    "url": "https://www.bg.com.bo/beneficios/programa-descuentos/",
    "kind": "descuento",
-   "status": "vigente",
-   "payment": "Tarjetas del banco",
+   "status": "por_confirmar",
+   "conditions": "No se pudo ver en cuáles ni cuánto.",
    "part": "bancos_super_viajes"
   },
   {
-   "id": "bmsc-comercios",
-   "business": "Banco Mercantil Santa Cruz",
-   "title": "Entre 5% y 20% en comercios",
-   "category": "bancos_telefonia",
-   "url": "https://www.bmsc.com.bo/benefits/discounts",
+   "id": "bmsc-yango-domingos",
+   "business": "Yango",
+   "title": "20% en restaurantes los domingos",
+   "category": "comida",
+   "url": "https://www.bmsc.com.bo/clientBenefitDetails?key=detalle-beneficio-siete",
    "kind": "descuento",
    "status": "vigente",
-   "highlight": "5–20%",
-   "payment": "Tarjetas del banco",
-   "conditions": "Depende del comercio y del día.",
+   "highlight": "20%",
+   "weekdays": [
+    7
+   ],
+   "departments": [
+    "La Paz",
+    "Santa Cruz",
+    "Cochabamba"
+   ],
+   "payment": "Banco Mercantil Santa Cruz",
+   "conditions": "Hasta Bs 50 por pedido. Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "bnb-farmacorp-amarket-viernes",
+   "business": "Farmacorp y Amarket",
+   "title": "10% los viernes con BNB",
+   "category": "super_farmacia",
+   "url": "https://www.reduno.com.bo/espacio-empresarial/nexocorp-y-bnb-sellan-alianza-para-ofrecer-10-de-descuento-todos-los-viernes-en-farmacorp-y-amarket-2026112721858",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "10%",
+   "weekdays": [
+    5
+   ],
+   "payment": "Tarjeta BNB",
+   "detail": "Farmacorp en todo el país; Amarket en Santa Cruz.",
+   "conditions": "Debes estar en FarmaClub. Compra máxima de Bs 500 al día. Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "dismac-yape-2027-01-02",
+   "business": "Dismac",
+   "title": "10% en marcas seleccionadas",
+   "category": "tiendas",
+   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "10%",
+   "dates": [
+    "2027-01-02"
+   ],
+   "payment": "QR de Yape",
+   "departments": [
+    "Santa Cruz",
+    "La Paz",
+    "Cochabamba",
+    "Chuquisaca",
+    "Tarija"
+   ],
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "dr-osvaldo-yape-2027-01-03",
+   "business": "Farmacias Dr. Osvaldo",
+   "title": "15% en farmacias",
+   "category": "super_farmacia",
+   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "15%",
+   "dates": [
+    "2027-01-03"
+   ],
+   "payment": "QR de Yape",
+   "departments": [
+    "Santa Cruz"
+   ],
    "part": "bancos_super_viajes"
   },
   {
@@ -76,7 +204,7 @@
    "url": "https://www.entel.bo/CombosPromocionesVigentes",
    "kind": "descuento",
    "status": "vigente",
-   "highlight": "Bs 210",
+   "highlight": "50%",
    "price_now": 210,
    "price_before": 420,
    "ends_on": "2027-01-31",
@@ -91,7 +219,7 @@
    "url": "https://www.entel.bo/CombosPromocionesVigentes",
    "kind": "descuento",
    "status": "vigente",
-   "highlight": "Bs 160",
+   "highlight": "50%",
    "price_now": 160,
    "price_before": 320,
    "ends_on": "2027-01-31",
@@ -121,7 +249,7 @@
    "url": "https://www.entel.bo/CombosPromocionesVigentes",
    "kind": "descuento",
    "status": "vigente",
-   "highlight": "Bs 260",
+   "highlight": "50%",
    "price_now": 260,
    "price_before": 520,
    "ends_on": "2027-01-31",
@@ -131,20 +259,58 @@
   {
    "id": "entel-ilimitado-2027-02-05",
    "business": "Entel",
-   "title": "Internet ilimitado: 12 horas a Bs 6 o 2 días a Bs 15",
+   "title": "Mega Ilimitados desde Bs 4 por 6 horas",
    "category": "bancos_telefonia",
    "url": "https://www.entel.bo/MovilPromosVigentes",
    "kind": "util",
    "status": "vigente",
-   "highlight": "Bs 6",
+   "highlight": "Bs 4",
+   "price_now": 4,
    "ends_on": "2027-02-05",
    "detail": "No es un descuento, pero puede servirte.",
    "part": "bancos_super_viajes"
   },
   {
+   "id": "farmacias-chavez-web",
+   "business": "Farmacias Chávez",
+   "title": "Rebajas en su web",
+   "category": "super_farmacia",
+   "url": "https://www.farmaciaschavez.com.bo/promotions",
+   "kind": "descuento",
+   "status": "vigente",
+   "detail": "Ejemplo: protector Neutrogena Sun Fresh a Bs 153,60 (antes Bs 192).",
+   "conditions": "Mira el precio final: algunas etiquetas dicen 70% y la rebaja real es 10%. Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "farmacorp-farmaclub",
+   "business": "Farmacorp",
+   "title": "7% en medicamentos de tratamiento continuo",
+   "category": "super_farmacia",
+   "url": "https://farmacorp.com/pages/landingfarmaclub",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "7%",
+   "detail": "Todos los días.",
+   "conditions": "Con FarmaClub. Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "farmacorp-ofertas-web",
+   "business": "Farmacorp",
+   "title": "19% a 50% en productos seleccionados",
+   "category": "super_farmacia",
+   "url": "https://farmacorp.com/collections/ofertas",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "19–50%",
+   "conditions": "Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
    "id": "farmacorp-yape-2027-01-03",
    "business": "Farmacorp",
-   "title": "15% en 220 sucursales",
+   "title": "15% en todo el país",
    "category": "super_farmacia",
    "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
    "kind": "descuento",
@@ -154,7 +320,34 @@
     "2027-01-03"
    ],
    "payment": "QR de Yape",
-   "conditions": "No incluye psicotrópicos ni estupefacientes.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "fidalga-ofertas-web",
+   "business": "Fidalga",
+   "title": "8% a 50% en productos seleccionados",
+   "category": "super_farmacia",
+   "url": "https://www.fidalga.com/collections/ofertas",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "8–50%",
+   "conditions": "Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "impuestos-scz-2027-02-14",
+   "business": "Alcaldía de Santa Cruz de la Sierra",
+   "title": "20% en impuestos municipales 2027 por pago anticipado",
+   "category": "otros",
+   "url": "https://www.reduno.com.bo/noticias/alcalde-saavedra-anuncia-20-de-descuento-para-contribuyentes-cumplidos-20261210143350",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "20%",
+   "ends_on": "2027-02-14",
+   "departments": [
+    "Santa Cruz"
+   ],
+   "place": "Santa Cruz de la Sierra",
    "part": "bancos_super_viajes"
   },
   {
@@ -166,50 +359,139 @@
    "kind": "descuento",
    "status": "vigente",
    "highlight": "50%",
-   "detail": "Adultos mayores: 20% en bus y 40% en avión. Es obligatorio por norma.",
+   "detail": "Adultos mayores con cédula: 20% en bus interdepartamental y 40% en avión. Es obligatorio por norma.",
+   "conditions": "El 50% es sobre la tarifa máxima.",
    "part": "bancos_super_viajes"
   },
   {
-   "id": "pc-hipermaxi-jueves",
-   "business": "Farmacias Hipermaxi",
-   "title": "10% los jueves",
-   "category": "super_farmacia",
-   "url": "https://deredes.tv/2025/12/29/este-jueves-cuida-tu-salud-y-tu-bolsillo-jueves-de-ahorro-en-farmacias-hipermaxi-10-de-descuento-en-el-total-de-tu/",
+   "id": "pc-derma-spa",
+   "business": "Derma Spa Salud y Belleza",
+   "title": "2x1 en limpieza facial",
+   "category": "servicios",
+   "url": "https://www.facebook.com/DermaSpaSaludybelleza",
    "kind": "descuento",
    "status": "por_confirmar",
-   "conditions": "La nota que lo respalda es de 2025.",
-   "highlight": "10%",
+   "highlight": "2x1",
+   "conditions": "Sin fecha.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "pc-hipermaxi-sucursales",
+   "business": "Hipermaxi",
+   "title": "Rebajas distintas por sucursal",
+   "category": "super_farmacia",
+   "url": "https://www.hipermaxi.com/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "No se sabe si siguen vigentes.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "pc-hotel-tropical-inn",
+   "business": "Hotel Tropical INN",
+   "title": "20% por Carnaval",
+   "category": "servicios",
+   "url": "https://www.facebook.com/p/Hotel-Tropical-INN-100078064672973/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "highlight": "20%",
+   "departments": [
+    "Santa Cruz"
+   ],
+   "conditions": "No dice el año.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "pc-pet-center-bano",
+   "business": "Pet Center",
+   "title": "15% en baño para dos perros, martes a jueves",
+   "category": "servicios",
+   "url": "https://petshop.petcenter.com.bo/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "highlight": "15%",
    "weekdays": [
+    2,
+    3,
     4
    ],
+   "conditions": "Sin fecha y con la ciudad por confirmar.",
    "part": "bancos_super_viajes"
   },
   {
    "id": "tigo-hogar-navidad-2027-01-10",
    "business": "Tigo Hogar",
-   "title": "TV Inicial, «Ahorro Navideño»",
+   "title": "«Ahorro Navideño»: Bs 139 al mes por 3 meses",
    "category": "bancos_telefonia",
-   "url": "https://ayuda.tigo.com.bo/hc/centro-de-ayuda/es/categories/internet-fijo",
+   "url": "https://ayuda.tigo.com.bo/hc/centro-de-ayuda/articles/16006177464048211-oferta-para-suscripciones-nuevas-tigo-hogar",
    "kind": "descuento",
    "status": "vigente",
-   "highlight": "Bs 100",
-   "price_now": 100,
+   "highlight": "Bs 139",
+   "price_now": 139,
    "ends_on": "2027-01-10",
-   "detail": "Incluye el mes en curso y la instalación.",
-   "conditions": "Para clientes nuevos.",
+   "detail": "Pago inicial de Bs 1.",
+   "conditions": "Solo clientes nuevos, en planes elegidos.",
    "part": "bancos_super_viajes"
   },
   {
    "id": "tigo-recargas-2027-02-09",
    "business": "Tigo",
-   "title": "50% extra en recargas",
+   "title": "50% de saldo extra en recargas digitales",
    "category": "bancos_telefonia",
-   "url": "https://ayuda.tigo.com.bo/hc/centro-de-ayuda/es/categories/movil",
+   "url": "https://ayuda.tigo.com.bo/hc/centro-de-ayuda/articles/12774176124945211-promocion-recarga-digitales",
    "kind": "descuento",
    "status": "vigente",
    "highlight": "+50%",
    "ends_on": "2027-02-09",
-   "payment": "Mi Tigo, Tigo Money, apps de bancos o billeteras",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "viva-debito-automatico",
+   "business": "VIVA",
+   "title": "10% en la factura postpago",
+   "category": "bancos_telefonia",
+   "url": "https://debito-automatico.viva.com.bo/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "10%",
+   "payment": "Débito automático",
+   "conditions": "En planes de la oferta actual. Sin fecha de fin publicada.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "wistupiku-yape-2027-01-01",
+   "business": "Wistupiku",
+   "title": "Empanada de pollo y mocochinchi",
+   "category": "comida",
+   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "Bs 14",
+   "dates": [
+    "2027-01-01"
+   ],
+   "payment": "QR de Yape",
+   "price_now": 14,
+   "price_before": 20,
+   "departments": [
+    "Santa Cruz",
+    "La Paz",
+    "Cochabamba",
+    "Chuquisaca"
+   ],
+   "detail": "También en El Alto.",
+   "part": "bancos_super_viajes"
+  },
+  {
+   "id": "yape-libre-tigo-2027-08-11",
+   "business": "Yape",
+   "title": "Usar Yape con línea Tigo no gasta megas",
+   "category": "bancos_telefonia",
+   "url": "https://www.yape.com.bo/productos/promos/yapealibrecontigov2/",
+   "kind": "util",
+   "status": "vigente",
+   "ends_on": "2027-08-11",
+   "detail": "No es un descuento, pero puede servirte.",
    "part": "bancos_super_viajes"
   },
   {

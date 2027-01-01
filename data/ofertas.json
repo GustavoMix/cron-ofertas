@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T02:09:49-04:00",
+ "generated_at": "2027-01-01T02:14:07-04:00",
  "best_id": "fcbcb-libros-2027-01-15",
  "sources_checked": 0,
  "sources_total": 0,
@@ -14,6 +14,12 @@
   "bancos_super_viajes": {
    "generated_at": "2027-01-01T02:09:49-04:00",
    "best_id": "farmacorp-yape-2027-01-03",
+   "sources_checked": null,
+   "sources_total": null
+  },
+  "comida": {
+   "generated_at": "2027-01-01T02:14:07-04:00",
+   "best_id": "wistupiku-yape-2027-01-01",
    "sources_checked": null,
    "sources_total": null
   }
@@ -385,6 +391,136 @@
     "2027-01-09"
    ],
    "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "baneco-pedidosya-viernes",
+   "business": "PedidosYa",
+   "title": "20% los viernes",
+   "category": "comida",
+   "url": "https://www.baneco.com.bo/tarjeta-de-credito",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "20%",
+   "weekdays": [
+    5
+   ],
+   "excluded_dates": [
+    "2027-01-01"
+   ],
+   "payment": "Tarjeta de crédito del Banco Económico",
+   "conditions": "Hasta Bs 50 por pedido y Bs 100 al mes. No vale en feriados.",
+   "part": "comida"
+  },
+  {
+   "id": "bmsc-yango-domingos",
+   "business": "Yango",
+   "title": "20% en restaurantes los domingos",
+   "category": "comida",
+   "url": "https://www.bmsc.com.bo/clientBenefitDetails?key=detalle-beneficio-siete",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "20%",
+   "weekdays": [
+    7
+   ],
+   "departments": [
+    "La Paz",
+    "Santa Cruz",
+    "Cochabamba"
+   ],
+   "payment": "Tarjetas del Banco Mercantil Santa Cruz",
+   "conditions": "Hasta Bs 50 por pedido.",
+   "part": "comida"
+  },
+  {
+   "id": "pc-jades",
+   "business": "Jades Pizzas",
+   "title": "10% los martes",
+   "category": "comida",
+   "url": "https://www.facebook.com/jadespizzas.tarija/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "La publicación no tiene fecha.",
+   "highlight": "10%",
+   "weekdays": [
+    2
+   ],
+   "departments": [
+    "Tarija"
+   ],
+   "part": "comida"
+  },
+  {
+   "id": "pc-pikorico",
+   "business": "Piko Rico",
+   "title": "2 hamburguesas y papas",
+   "category": "comida",
+   "url": "https://www.facebook.com/Pikoricoempanadas/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "Es de diciembre, pero no dice el año.",
+   "highlight": "Bs 49",
+   "price_now": 49,
+   "departments": [
+    "Santa Cruz"
+   ],
+   "part": "comida"
+  },
+  {
+   "id": "pc-pizza-steve",
+   "business": "Pizza Steve Achumani",
+   "title": "2x1 los jueves",
+   "category": "comida",
+   "url": "https://www.facebook.com/PizzaSteveAchumani/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "La publicación no tiene fecha.",
+   "highlight": "2x1",
+   "weekdays": [
+    4
+   ],
+   "departments": [
+    "La Paz"
+   ],
+   "part": "comida"
+  },
+  {
+   "id": "pc-pollos-yacks",
+   "business": "Pollos Yack's",
+   "title": "Combos navideños rebajados",
+   "category": "comida",
+   "url": "https://www.facebook.com/pollosyacks/",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "conditions": "No se ven precios.",
+   "departments": [
+    "La Paz"
+   ],
+   "part": "comida"
+  },
+  {
+   "id": "wistupiku-yape-2027-01-01",
+   "business": "Wistupiku",
+   "title": "Empanada de pollo y mocochinchi",
+   "category": "comida",
+   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
+   "kind": "descuento",
+   "status": "vigente",
+   "highlight": "Bs 14",
+   "price_now": 14,
+   "price_before": 20,
+   "dates": [
+    "2027-01-01"
+   ],
+   "departments": [
+    "Santa Cruz",
+    "Cochabamba",
+    "La Paz",
+    "Chuquisaca"
+   ],
+   "payment": "QR de Yape",
+   "conditions": "En sucursales participantes y según stock.",
+   "part": "comida"
   }
  ]
 }

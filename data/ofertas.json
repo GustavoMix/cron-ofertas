@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2027-01-01T08:11:14-04:00",
+ "generated_at": "2027-01-02T08:10:42-04:00",
  "best_id": "entel-hogar-m-2027-01-31",
  "sources_checked": 202,
  "sources_total": 203,
@@ -18,7 +18,7 @@
    "sources_total": 68
   },
   "comida": {
-   "generated_at": "2027-01-01T08:11:10-04:00",
+   "generated_at": "2027-01-02T08:10:42-04:00",
    "best_id": null,
    "sources_checked": 66,
    "sources_total": 67
@@ -459,30 +459,6 @@
    "part": "bancos_super_viajes"
   },
   {
-   "id": "wistupiku-yape-2027-01-01",
-   "business": "Wistupiku",
-   "title": "Empanada de pollo y mocochinchi",
-   "category": "comida",
-   "url": "https://www.yape.com.bo/productos/promos/yapreferidos/",
-   "kind": "descuento",
-   "status": "vigente",
-   "highlight": "Bs 14",
-   "dates": [
-    "2027-01-01"
-   ],
-   "payment": "QR de Yape",
-   "price_now": 14,
-   "price_before": 20,
-   "departments": [
-    "Santa Cruz",
-    "La Paz",
-    "Cochabamba",
-    "Chuquisaca"
-   ],
-   "detail": "También en El Alto.",
-   "part": "bancos_super_viajes"
-  },
-  {
    "id": "yape-libre-tigo-2027-08-11",
    "business": "Yape",
    "title": "Usar Yape con línea Tigo no gasta megas",
@@ -777,12 +753,12 @@
    "business": "Burger King",
    "title": "2 pies de manzana por Bs 20",
    "category": "comida",
-   "url": "https://www.burgerking.com.bo/novedades/coleccion-del-rey/",
+   "url": "https://www.burgerking.com.bo/menu/postres/pay-de-manzana-2",
    "kind": "util",
    "status": "por_confirmar",
    "highlight": "Bs 20",
    "price_now": 20,
-   "conditions": "No se ve la fecha ni si es una rebaja.",
+   "conditions": "Está en su web oficial, pero sin fecha. Hasta agotar stock.",
    "part": "comida"
   },
   {
@@ -800,23 +776,43 @@
    "departments": [
     "Tarija"
    ],
+   "place": "Av. Potosí",
    "conditions": "La publicación no tiene fecha.",
    "part": "comida"
   },
   {
-   "id": "pc-pizza-steve-viernes",
+   "id": "pc-la-hogarena-sandwiches",
+   "business": "La Hogareña 856",
+   "title": "3 sándwiches de milanesa y mocochinchi",
+   "category": "comida",
+   "url": "https://www.pedidosya.com.bo/restaurantes/santa-cruz-de-la-sierra/la-hogarena-bb60c1f0-86a1-4584-9b79-5053c21840ee-menu",
+   "kind": "descuento",
+   "status": "por_confirmar",
+   "highlight": "Bs 27",
+   "price_now": 27,
+   "price_before": 30,
+   "departments": [
+    "Santa Cruz"
+   ],
+   "detail": "Por PedidosYa.",
+   "conditions": "No se ve fecha de fin ni si sigue hoy.",
+   "part": "comida"
+  },
+  {
+   "id": "pc-pizza-steve-finde",
    "business": "Pizza Steve",
-   "title": "Los viernes, la segunda pizza a Bs 5",
+   "title": "2x1 sábados y domingos de 13:00 a 17:00",
    "category": "comida",
    "url": "https://www.facebook.com/pizzastevebolivia/",
    "kind": "descuento",
    "status": "por_confirmar",
-   "highlight": "2ª Bs 5",
+   "highlight": "2x1",
    "weekdays": [
-    5
+    6,
+    7
    ],
-   "detail": "La Paz y otras ciudades.",
-   "conditions": "La publicación no tiene fecha. Puede cambiar según la sucursal.",
+   "detail": "La Paz; otras ciudades según la sucursal.",
+   "conditions": "El dato tiene unos 5 meses y los días cambian según la sucursal. Llama antes de ir.",
    "part": "comida"
   },
   {
@@ -835,44 +831,6 @@
    "departments": [
     "Cochabamba",
     "La Paz"
-   ],
-   "conditions": "La publicación no tiene fecha.",
-   "part": "comida"
-  },
-  {
-   "id": "pc-sushi-to-go-jueves",
-   "business": "Sushi To Go",
-   "title": "Handroll de kanikama y uno de pollo los jueves",
-   "category": "comida",
-   "url": "https://www.facebook.com/people/Sushi-To-Go/61556325977358/",
-   "kind": "descuento",
-   "status": "por_confirmar",
-   "highlight": "Bs 49",
-   "price_now": 49,
-   "weekdays": [
-    4
-   ],
-   "departments": [
-    "Santa Cruz"
-   ],
-   "conditions": "La publicación no tiene fecha.",
-   "part": "comida"
-  },
-  {
-   "id": "pc-sushi-to-go-martes",
-   "business": "Sushi To Go",
-   "title": "2 handrolls de pollo los martes",
-   "category": "comida",
-   "url": "https://www.facebook.com/people/Sushi-To-Go/61556325977358/",
-   "kind": "descuento",
-   "status": "por_confirmar",
-   "highlight": "Bs 39",
-   "price_now": 39,
-   "weekdays": [
-    2
-   ],
-   "departments": [
-    "Santa Cruz"
    ],
    "conditions": "La publicación no tiene fecha.",
    "part": "comida"

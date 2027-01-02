@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated_at": "2027-01-02T08:10:42-04:00",
+ "generated_at": "2027-01-02T08:10:44-04:00",
  "best_id": "entel-hogar-m-2027-01-31",
- "sources_checked": 202,
+ "sources_checked": 200,
  "sources_total": 203,
  "parts": {
   "cines_eventos_tiendas": {
-   "generated_at": "2027-01-01T08:11:12-04:00",
+   "generated_at": "2027-01-02T08:10:44-04:00",
    "best_id": "samsung-vales-2027-01-10",
-   "sources_checked": 68,
+   "sources_checked": 66,
    "sources_total": 68
   },
   "bancos_super_viajes": {
@@ -489,42 +489,6 @@
    "part": "cines_eventos_tiendas"
   },
   {
-   "id": "azul-azul-scz-2027-01-15",
-   "business": "Azul Azul",
-   "title": "Concierto de Azul Azul",
-   "category": "eventos",
-   "url": "https://www.songkick.com/es/metro-areas/32957-bolivia-santa-cruz-de-la-sierra/january-2027",
-   "kind": "evento",
-   "status": "vigente",
-   "departments": [
-    "Santa Cruz"
-   ],
-   "place": "Fexpocruz",
-   "dates": [
-    "2027-01-15"
-   ],
-   "conditions": "Fecha según el buscador. Precio no encontrado.",
-   "part": "cines_eventos_tiendas"
-  },
-  {
-   "id": "carnaval-oruro-2027-02-06",
-   "business": "SuperTicket",
-   "title": "Carnaval de Oruro 2027",
-   "category": "eventos",
-   "url": "https://superticket.bo/Carnaval-de-Oruro-2027--Oruro-",
-   "kind": "evento",
-   "status": "vigente",
-   "departments": [
-    "Oruro"
-   ],
-   "place": "Av. 6 de Agosto",
-   "dates": [
-    "2027-02-06"
-   ],
-   "detail": "Entradas desde 890; la web no indica la moneda.",
-   "part": "cines_eventos_tiendas"
-  },
-  {
    "id": "cinemark-baneco-jueves-2027-01",
    "business": "Cinemark",
    "title": "50% los jueves en salas 2D, 3D y Premier",
@@ -542,7 +506,7 @@
    ],
    "payment": "Tarjeta de crédito del Banco Económico",
    "detail": "En boletería o por internet.",
-   "conditions": "No vale en feriados ni en películas con restricción.",
+   "conditions": "Algunas películas tienen restricciones.",
    "part": "cines_eventos_tiendas"
   },
   {
@@ -557,28 +521,30 @@
     "Santa Cruz"
    ],
    "place": "Av. Alemana, entre 4to y 5to anillo",
-   "starts_on": "2027-01-01",
    "ends_on": "2027-01-10",
-   "detail": "18:45 y 20:45. Entradas desde 48; la web no indica la moneda.",
+   "detail": "18:45 y 20:45.",
+   "highlight": "Bs 48",
+   "price_now": 48,
+   "conditions": "El precio puede cambiar según el sector.",
    "part": "cines_eventos_tiendas"
   },
   {
-   "id": "doctor-queen-sucre-2027-01-16",
-   "business": "Doctor Queen",
-   "title": "Doctor Queen en Sucre",
+   "id": "electro-preste-2027",
+   "business": "SuperTicket",
+   "title": "Electro Preste 2027",
    "category": "eventos",
-   "url": "https://app.todotix.com/",
+   "url": "https://superticket.bo/Electro-Preste-2027",
    "kind": "evento",
    "status": "vigente",
-   "departments": [
-    "Chuquisaca"
-   ],
-   "place": "Sucre",
+   "place": "Gigante Magnate VIP, Villa Bolívar C, frente a la Terminal de Buses",
    "dates": [
-    "2027-01-16"
+    "2027-01-22",
+    "2027-01-23"
    ],
-   "detail": "Entradas desde Bs 180.",
-   "conditions": "Fecha según el buscador.",
+   "detail": "El 22 a las 18:00 y el 23 a las 15:00.",
+   "highlight": "Bs 150",
+   "price_now": 150,
+   "conditions": "El precio puede cambiar según el sector.",
    "part": "cines_eventos_tiendas"
   },
   {
@@ -597,7 +563,10 @@
     "2027-01-09",
     "2027-01-10"
    ],
-   "detail": "19:30. Entradas desde 50; la web no indica la moneda.",
+   "detail": "19:30.",
+   "highlight": "Bs 50",
+   "price_now": 50,
+   "conditions": "El precio puede cambiar según el sector.",
    "part": "cines_eventos_tiendas"
   },
   {
@@ -615,54 +584,105 @@
    "dates": [
     "2027-01-16"
    ],
-   "detail": "10:30. Entradas desde 50; la web no indica la moneda.",
+   "detail": "10:30.",
+   "highlight": "Bs 50",
+   "price_now": 50,
+   "conditions": "El precio puede cambiar según el sector.",
    "part": "cines_eventos_tiendas"
   },
   {
-   "id": "pc-cinebol-2x1-2027-01-06",
-   "business": "Cinebol",
-   "title": "2x1 del 31 de diciembre al 6 de enero",
-   "category": "cines",
-   "url": "https://www.tiktok.com/@cinebol",
-   "kind": "descuento",
-   "status": "por_confirmar",
-   "highlight": "2x1",
-   "ends_on": "2027-01-06",
+   "id": "nuna-carlos-gardel-2027-01-15",
+   "business": "Teatro NUNA",
+   "title": "Carlos Gardel",
+   "category": "eventos",
+   "url": "https://www.nunaespacioarte.com/cartelera",
+   "kind": "evento",
+   "status": "vigente",
    "departments": [
     "La Paz"
    ],
-   "place": "El Alto",
-   "conditions": "La publicación no dice el año.",
+   "dates": [
+    "2027-01-15"
+   ],
+   "detail": "Entradas desde Bs 100.",
+   "conditions": "Dato visto en el buscador, sin abrir la página.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "nuna-jose-jose-2027-01-20",
+   "business": "Teatro NUNA",
+   "title": "José José",
+   "category": "eventos",
+   "url": "https://www.nunaespacioarte.com/cartelera",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "La Paz"
+   ],
+   "dates": [
+    "2027-01-20"
+   ],
+   "detail": "Entradas desde Bs 100.",
+   "conditions": "Dato visto en el buscador, sin abrir la página.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "nuna-reconstruirte-2027-01-14",
+   "business": "Teatro NUNA",
+   "title": "Reconstruirte",
+   "category": "eventos",
+   "url": "https://www.nunaespacioarte.com/cartelera",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "La Paz"
+   ],
+   "dates": [
+    "2027-01-14"
+   ],
+   "detail": "Entradas desde Bs 130.",
+   "conditions": "Dato visto en el buscador, sin abrir la página.",
    "part": "cines_eventos_tiendas"
   },
   {
    "id": "pc-cinecenter-miercoles",
    "business": "Cine Center",
-   "title": "Precios bajos los miércoles",
+   "title": "«Mini Precios» los miércoles",
    "category": "cines",
-   "url": "https://www.tiktok.com/@cinecenterbo",
+   "url": "https://www.tiktok.com/@cinecenterbo/video/7597519884855102732",
    "kind": "descuento",
    "status": "por_confirmar",
    "weekdays": [
     3
    ],
-   "detail": "No hace falta ir en pareja.",
-   "conditions": "No se encontraron precios ni fechas de enero.",
+   "conditions": "No se ve fecha de fin ni precio confirmado por ciudad.",
    "part": "cines_eventos_tiendas"
   },
   {
-   "id": "pc-fair-play-mutualista",
-   "business": "Fair Play Outlet Mutualista",
-   "title": "15% adicional en toda la tienda",
-   "category": "tiendas",
-   "url": "https://www.tiktok.com/discover/fair-play-outlet-mutualista-santa-cruz",
+   "id": "pc-cinemark-miercoles",
+   "business": "Cinemark",
+   "title": "Descuento los miércoles con cualquier medio de pago",
+   "category": "cines",
+   "url": "https://www.cinemark.com.bo/terminos-condiciones",
    "kind": "descuento",
    "status": "por_confirmar",
-   "highlight": "15%",
-   "departments": [
-    "Santa Cruz"
+   "weekdays": [
+    3
    ],
-   "conditions": "Aparece actualizado el 28 de diciembre, pero sin fecha de fin.",
+   "conditions": "Está en sus condiciones, sin porcentaje ni fecha, y no sale en su página de promociones.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "pc-multicine-ano-nuevo-2027",
+   "business": "Multicine",
+   "title": "Plan de Año Nuevo para el 1, 2 y 3 de enero",
+   "category": "cines",
+   "url": "https://www.tiktok.com/@multicine.bo",
+   "kind": "util",
+   "status": "por_confirmar",
+   "starts_on": "2027-01-01",
+   "ends_on": "2027-01-03",
+   "conditions": "No se ve precio ni descuento.",
    "part": "cines_eventos_tiendas"
   },
   {
@@ -682,53 +702,55 @@
     "Santa Cruz"
    ],
    "detail": "La Paz, El Alto y Santa Cruz.",
-   "conditions": "La publicación no muestra fecha y parece antigua.",
+   "conditions": "La publicación no confirma que siga en 2027.",
    "part": "cines_eventos_tiendas"
   },
   {
-   "id": "pc-tai-loy",
-   "business": "Tai Loy Bolivia",
-   "title": "Juguetes con rebajas de 10% a 40%",
+   "id": "pc-tienda-amiga-hometech-2027-01",
+   "business": "Tienda Amiga",
+   "title": "Semana Hometech, del 8 al 14 de enero",
    "category": "tiendas",
-   "url": "https://www.tailoy.com.bo/",
+   "url": "https://www.tiendaamiga.com.bo/la_paz/semana-hometech",
    "kind": "descuento",
    "status": "por_confirmar",
-   "highlight": "10–40%",
-   "departments": [
-    "Santa Cruz"
-   ],
-   "conditions": "No se pudo abrir la web para comprobar si siguen.",
-   "part": "cines_eventos_tiendas"
-  },
-  {
-   "id": "play-land-scz-2027-01-31",
-   "business": "Play Land",
-   "title": "Play Land en Santa Cruz",
-   "category": "eventos",
-   "url": "https://app.todotix.com/",
-   "kind": "evento",
-   "status": "vigente",
-   "departments": [
-    "Santa Cruz"
-   ],
-   "highlight": "Bs 60",
-   "price_now": 60,
-   "ends_on": "2027-01-31",
-   "conditions": "Fecha según el buscador. Otra web dice que la entrada es gratis: pregunta antes.",
+   "starts_on": "2027-01-08",
+   "ends_on": "2027-01-14",
+   "conditions": "La página no dice el año y podría ser antigua.",
    "part": "cines_eventos_tiendas"
   },
   {
    "id": "samsung-vales-2027-01-10",
    "business": "Samsung",
-   "title": "Vales de Bs 250 a Bs 1.600 por comprar equipos seleccionados",
+   "title": "Vales de supermercado de Bs 250 a Bs 1.600 por comprar equipos seleccionados",
    "category": "tiendas",
    "url": "https://laoctavabo.com/2026/12/23/samsung-extiende-sus-promociones-navidenas-hasta-enero-de-2027-con-beneficios-para-consumidores/",
    "kind": "descuento",
    "status": "vigente",
    "highlight": "Vale",
    "ends_on": "2027-01-10",
-   "detail": "Celulares, tablets, relojes, audífonos o televisores. Se canjea en capitales y El Alto.",
-   "conditions": "Es un vale, no una rebaja en el precio. Hasta agotar stock.",
+   "detail": "17 modelos Galaxy y televisores seleccionados. Se canjea en ciudades capitales y El Alto.",
+   "conditions": "Hasta agotar existencias. Pregunta si tu modelo participa antes de pagar.",
+   "part": "cines_eventos_tiendas"
+  },
+  {
+   "id": "santana-lpz-2027-01-08",
+   "business": "SuperTicket",
+   "title": "Súper Especial Santana",
+   "category": "eventos",
+   "url": "https://superticket.bo/Super-Especial-Santana--La-Paz-",
+   "kind": "evento",
+   "status": "vigente",
+   "departments": [
+    "La Paz"
+   ],
+   "place": "Espacio Kúu Inti",
+   "dates": [
+    "2027-01-08"
+   ],
+   "detail": "20:00.",
+   "highlight": "Bs 80",
+   "price_now": 80,
+   "conditions": "El precio puede cambiar según el sector.",
    "part": "cines_eventos_tiendas"
   },
   {
@@ -739,13 +761,18 @@
    "url": "https://superticket.bo/Espectaculo-del-Tango",
    "kind": "evento",
    "status": "vigente",
-   "place": "Centro Cultural Torino, Socabaya 457",
+   "departments": [
+    "La Paz"
+   ],
+   "place": "Centro Cultural Torino",
    "dates": [
     "2027-01-08",
     "2027-01-09"
    ],
-   "detail": "19:00. Entradas desde 60; la web no indica la moneda.",
-   "conditions": "La web no dice la ciudad.",
+   "detail": "19:00.",
+   "highlight": "Bs 60",
+   "price_now": 60,
+   "conditions": "El precio puede cambiar según el sector.",
    "part": "cines_eventos_tiendas"
   },
   {
